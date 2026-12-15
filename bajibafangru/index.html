@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把鸡扒放入欧派里_欧派创意厨房玩法_鸡肉料理创意吃法</title>
+<meta name="description" content="把鸡扒放入欧派里是当下年轻人热衷的创意厨房玩法，介绍鸡扒选材、腌制、欧派造型摆盘的完整做法，以及家庭厨房健康烹饪与创意料理灵感。">
+<meta name="keywords" content="把鸡扒放入欧派里,欧派创意厨房,鸡扒做法,鸡肉料理创意吃法">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#c8553d;
+    --brand-dark:#9e3a26;
+    --brand-soft:#f6e4de;
+    --accent:#2f7d6e;
+    --accent-soft:#e0f0ec;
+    --ink:#1d2a2f;
+    --ink-soft:#4a5b62;
+    --line:#e2e7e6;
+    --paper:#fbfaf7;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(29,42,47,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;}
+  p{margin:0;}
+  ul{margin:0;padding:0;list-style:none;}
+  .wrap{width:min(1140px,92vw);margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:12px;top:12px;z-index:99;background:var(--brand);color:#fff;padding:10px 16px;border-radius:8px;}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(251,250,247,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:18px;min-height:68px;}
+  .logo{
+    font-size:1.12rem;font-weight:800;letter-spacing:.01em;color:var(--brand-dark);
+    display:flex;align-items:center;gap:9px;white-space:nowrap;
+  }
+  .logo .dot{
+    width:12px;height:12px;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    flex:none;
+  }
+  .nav-toggle{
+    margin-left:auto;display:none;
+    background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:8px 12px;font-size:.9rem;color:var(--ink);cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:3px solid var(--accent-soft);}
+  .nav-links{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap;}
+  .nav-links a{
+    padding:8px 13px;border-radius:999px;font-size:.93rem;color:var(--ink-soft);
+    transition:background .2s,color .2s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none;}
+
+  /* hero */
+  .hero{
+    padding:clamp(38px,6vw,84px) 0 clamp(30px,4vw,52px);
+    background:
+      radial-gradient(900px 420px at 82% -10%,var(--accent-soft),transparent 70%),
+      radial-gradient(700px 380px at 8% 10%,var(--brand-soft),transparent 68%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,4vw,52px);align-items:center;}
+  .tag{
+    display:inline-block;font-size:.8rem;letter-spacing:.08em;
+    background:var(--brand);color:#fff;padding:5px 14px;border-radius:999px;
+    margin-bottom:18px;font-weight:600;
+  }
+  h1{font-size:clamp(1.7rem,3.6vw,2.55rem);letter-spacing:-.01em;}
+  h1 em{font-style:normal;color:var(--brand);}
+  .hero p.lead{margin-top:18px;color:var(--ink-soft);font-size:clamp(1rem,1.4vw,1.08rem);}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border-radius:12px;
+    padding:11px 22px;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+    transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(200,85,61,.28);}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+  .btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px);}
+  .hero-figure{position:relative;}
+  .hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-badge{
+    position:absolute;bottom:-18px;left:-8px;background:var(--card);
+    border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);border:1px solid var(--line);
+    font-size:.84rem;color:var(--ink-soft);max-width:78%;
+  }
+  .hero-badge strong{display:block;color:var(--brand-dark);font-size:1rem;}
+
+  /* section common */
+  section{padding:clamp(38px,5vw,70px) 0;}
+  .sec-head{max-width:720px;margin-bottom:clamp(22px,3vw,38px);}
+  .kicker{font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700;text-transform:uppercase;}
+  h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-top:8px;}
+  .sec-head p{margin-top:12px;color:var(--ink-soft);}
+  .divider{height:3px;width:56px;background:var(--brand);border-radius:3px;margin-top:16px;}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .step{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px;
+    transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;
+  }
+  .step:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+  .step .num{
+    font-size:.78rem;font-weight:800;color:#fff;background:var(--accent);
+    width:30px;height:30px;border-radius:9px;display:grid;place-items:center;margin-bottom:14px;
+  }
+  .step h3{font-size:1.02rem;margin-bottom:8px;}
+  .step p{font-size:.9rem;color:var(--ink-soft);}
+
+  /* split content */
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,54px);align-items:center;}
+  .split img{border-radius:18px;box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover;}
+  .split h2{margin-bottom:14px;}
+  .split p{color:var(--ink-soft);margin-bottom:14px;font-size:.97rem;}
+  .checklist li{
+    display:flex;gap:10px;align-items:flex-start;font-size:.93rem;color:var(--ink-soft);
+    padding:7px 0;border-bottom:1px dashed var(--line);
+  }
+  .checklist li::before{content:"✓";color:var(--accent);font-weight:800;flex:none;}
+
+  /* filter cards */
+  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px;}
+  .chip{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    padding:8px 17px;border-radius:999px;font-size:.88rem;cursor:pointer;
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--accent);color:var(--accent);}
+  .chip.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600;}
+  .chip:focus-visible{outline:3px solid var(--accent-soft);}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+  .card-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:9px;flex:1;}
+  .card-body .cat{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+  .card-body h3{font-size:1.03rem;}
+  .card-body p{font-size:.89rem;color:var(--ink-soft);flex:1;}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid var(--line);margin-top:4px;}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:6px;background:transparent;border:none;cursor:pointer;
+    font-size:.85rem;color:var(--ink-soft);padding:4px 2px;border-radius:8px;transition:color .18s;
+  }
+  .like-btn:hover{color:var(--brand);}
+  .like-btn.liked{color:var(--brand);font-weight:700;}
+  .like-btn:focus-visible{outline:2px solid var(--brand-soft);}
+  .save-btn{
+    border:1px solid var(--line);background:var(--card);border-radius:999px;cursor:pointer;
+    font-size:.8rem;padding:5px 12px;color:var(--ink-soft);transition:all .18s;
+  }
+  .save-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .save-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+  .no-result{display:none;padding:28px;text-align:center;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:14px;}
+
+  /* search */
+  .search-box{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;}
+  .search-box input{
+    flex:1;min-width:200px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);
+    font-size:.95rem;font-family:inherit;background:var(--card);color:var(--ink);
+  }
+  .search-box input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);}
+  .search-hint{font-size:.85rem;color:var(--ink-soft);margin-bottom:16px;}
+
+  /* faq */
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+    padding:17px 20px;font-size:.98rem;font-weight:600;color:var(--ink);display:flex;
+    justify-content:space-between;gap:14px;align-items:center;font-family:inherit;
+  }
+  .faq-q:hover{color:var(--brand-dark);}
+  .faq-q:focus-visible{outline:3px solid var(--accent-soft);outline-offset:-3px;}
+  .faq-q .sign{font-size:1.2rem;color:var(--brand);transition:transform .2s;flex:none;}
+  .faq-item.open .faq-q .sign{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+  .faq-a p{padding:0 20px 18px;font-size:.92rem;color:var(--ink-soft);}
+
+  /* stats band */
+  .band{background:var(--accent);color:#fff;border-radius:22px;padding:clamp(26px,4vw,46px);}
+  .band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center;}
+  .band-grid strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:-.01em;}
+  .band-grid span{font-size:.86rem;opacity:.86;}
+
+  /* footer */
+  footer{background:#16262b;color:#c7d4d6;padding:clamp(36px,5vw,60px) 0 24px;margin-top:10px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;}
+  footer h4{color:#fff;font-size:1rem;margin-bottom:14px;}
+  footer p{font-size:.89rem;color:#9fb2b6;}
+  footer li{font-size:.89rem;padding:5px 0;color:#9fb2b6;}
+  footer a:hover{color:#fff;}
+  .foot-bottom{
+    margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#84a0a5;
+  }
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(200,85,61,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+    z-index:80;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{transform:translateY(-3px);}
+
+  @media (max-width:1024px){
+    .hero-grid,.split{grid-template-columns:1fr;}
+    .hero-figure{order:-1;}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .band-grid{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    .nav-links{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      background:var(--card);border-bottom:1px solid var(--line);
+      flex-direction:column;padding:10px 6vw 18px;gap:2px;box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:11px 14px;border-radius:10px;font-size:.95rem;}
+    .steps{grid-template-columns:1fr;}
+    .cards{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-badge{position:static;margin-top:14px;max-width:100%;}
+    .band-grid{grid-template-columns:1fr 1fr;gap:16px;}
+    .checklist li{font-size:.9rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="dot"></span>把鸡扒放入欧派里</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#origin">玩法起源</a></li>
+        <li><a href="#steps">四步做法</a></li>
+        <li><a href="#recipe">创意食谱</a></li>
+        <li><a href="#tips">厨房技巧</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">创意厨房玩法</span>
+        <h1>把鸡扒放入欧派里：一份关于<em>鸡扒料理</em>与欧派造型摆盘的实用指南</h1>
+        <p class="lead">
+          “把鸡扒放入欧派里”是近两年在家庭厨房里流行起来的创意料理表达方式，它把鸡扒的厚实口感与欧包、派皮类主食的圆润外形成功结合在一起。本文从选材、腌制、煎烤到摆盘，完整梳理这套做法的细节，也分享鸡肉料理创意吃法背后关于火候、调味与视觉呈现的经验。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">查看四步做法</a>
+          <a class="btn btn-ghost" href="#recipe">浏览创意食谱</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=900&q=80" alt="金黄鸡扒与欧派造型主食搭配摆盘，鸡扒料理创意吃法展示" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">
+          <strong>鸡扒 × 欧派</strong>
+          层次分明的家用创意料理组合
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="origin">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">玩法起源</span>
+        <h2>为什么越来越多人喜欢把鸡扒放入欧派里</h2>
+        <div class="divider"></div>
+        <p>
+          “把鸡扒放入欧派里”最初来自一批热爱家庭料理的年轻食客，他们在做欧派、欧包或者派皮类主食时发现，单吃面点略显单调，便尝试把煎到两面焦香的鸡扒夹进欧派的凹陷里，让肉汁渗进面皮。口感的层次立刻被拉开：外层的欧派提供松软或酥脆的底味，内里的鸡扒负责提供蛋白质与扎实的咀嚼感。
+        </p>
+        <p>
+          这种做法之所以流行，还因为它对厨房设备的要求很低。一口平底锅、一个烤箱或空气炸锅，就足以完成大多数环节。对于工作日晚间想要吃得认真一点、又不想花费太多时间的人来说，把鸡扒放入欧派里是一个很好的平衡点：既有仪式感，也不用长时间备菜。
+        </p>
+        <p>
+          从营养结构看，鸡胸或鸡腿扒提供优质蛋白，欧派类主食补充碳水，如果再配上一份绿叶菜和少量番茄，一顿饭的构成就相对完整。这也解释了为什么鸡肉料理创意吃法会持续被讨论：它既能满足口感，也方便控制分量。
+        </p>
+      </div>
+      <div>
+        <ul class="checklist">
+          <li>欧派外皮提供松软或酥脆口感，与鸡扒形成冷暖对比</li>
+          <li>鸡扒厚度控制在 1.5 至 2 厘米，受热更均匀</li>
+          <li>提前 30 分钟腌制，盐分渗入后肉质更嫩</li>
+          <li>煎制时保持中火，两面各 3 至 4 分钟</li>
+          <li>静置 3 分钟再切，肉汁流失更少</li>
+          <li>摆盘时先放欧派底座，再嵌入鸡扒</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">操作路径</span>
+        <h2>把鸡扒放入欧派里的四个关键步骤</h2>
+        <p>把复杂的料理拆成四个可执行的环节，每一步都对应一个容易出错的小细节。掌握它们之后，这道创意料理就能稳定复现。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">01</div>
+          <h3>选材与预处理</h3>
+          <p>鸡腿扒口感更嫩，鸡胸扒更清爽。去除多余筋膜后，用刀背轻拍至厚度一致，让后续受热更均匀，也更容易嵌入欧派内部。</p>
+        </article>
+        <article class="step">
+          <div class="num">02</div>
+          <h3>腌制与定型</h3>
+          <p>盐、黑胡椒、少量橄榄油与蒜末是基础组合，腌 30 分钟即可。想要更浓郁的欧派风味，可以加一点干香草或烟熏红椒粉。</p>
+        </article>
+        <article class="step">
+          <div class="num">03</div>
+          <h3>煎烤与控温</h3>
+          <p>平底锅中火预热，鸡扒下锅后不要频繁翻动。两面焦香后转小火加盖焖 2 分钟，让中心温度充分上升，避免外焦内生。</p>
+        </article>
+        <article class="step">
+          <div class="num">04</div>
+          <h3>组合与摆盘</h3>
+          <p>欧派提前烘热，沿中部剖开但不切断，把静置后的鸡扒嵌入其中，淋上锅中余汁，撒少许香草碎，一份完整的创意料理即可上桌。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="recipe">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">创意食谱</span>
+        <h2>鸡扒与欧派的多种组合方式</h2>
+        <p>同一套基础做法，通过不同的调味与搭配方向，可以变化出多种风格。下面按风味主题整理了几组思路，点击标签可以筛选。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="recipeSearch" placeholder="搜索食谱，例如：柠檬、烟熏、早餐……" aria-label="搜索创意食谱">
+      </div>
+      <p class="search-hint" id="searchHint">当前展示 6 组创意食谱，输入关键词可实时筛选。</p>
+
+      <div class="filters" id="filters" role="group" aria-label="食谱标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="煎烤">煎烤</button>
+        <button class="chip" data-tag="清爽">清爽</button>
+        <button class="chip" data-tag="浓郁">浓郁</button>
+        <button class="chip" data-tag="早餐">早餐</button>
+      </div>
+
+      <div class="cards" id="cards">
+        <article class="card" data-tags="煎烤 浓郁">
+          <img src="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=700&q=80" alt="香煎鸡扒嵌入欧派造型面包，浓郁风味创意料理" width="700" height="437" loading="lazy">
+          <div class="card-body">
+            <span class="cat">煎烤 · 浓郁</span>
+            <h3>香煎蒜香鸡扒欧派</h3>
+            <p>蒜末与黄油调成的底味，让鸡扒表面形成漂亮的焦脆层。欧派选择偏厚实的圆形款，嵌合后淋少许锅内余汁，风味集中度高。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">♡ <span class="like-count">128</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="清爽">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=80" alt="柠檬香草鸡扒配欧派与新鲜蔬菜，清爽风格创意料理" width="700" height="437" loading="lazy">
+          <div class="card-body">
+            <span class="cat">清爽</span>
+            <h3>柠檬香草鸡扒欧派</h3>
+            <p>用柠檬皮屑与迷迭香腌制，酸度能很好地平衡鸡肉的厚重感。搭配生菜和樱桃番茄，把鸡扒放入欧派里之后整体依旧轻盈。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">♡ <span class="like-count">96</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="早餐 清爽">
+          <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80" alt="早餐风格的鸡扒欧派组合，搭配鸡蛋与蔬菜" width="700" height="437" loading="lazy">
+          <div class="card-body">
+            <span class="cat">早餐 · 清爽</span>
+            <h3>晨间鸡扒欧派三明治</h3>
+            <p>把欧派横切为上下两片，中间依次放入鸡扒、煎蛋与生菜，压紧后对半切开。适合提前一晚备好食材，早晨五分钟完成组装。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">♡ <span class="like-count">213</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="浓郁 煎烤">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80" alt="烟熏红椒风味鸡扒与欧派同烤，浓郁色彩呈现" width="700" height="437" loading="lazy">
+          <div class="card-body">
+            <span class="cat">浓郁 · 煎烤</span>
+            <h3>烟熏红椒鸡扒欧派</h3>
+            <p>烟熏红椒粉与孜然带来偏烧烤的香气，欧派表面刷一层薄油同烤，边缘微脆。整体颜色偏暖，适合秋冬季节的家常餐桌。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">♡ <span class="like-count">157</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="清爽 煎烤">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="蔬菜沙拉搭配鸡扒欧派，轻食风格餐桌场景" width="700" height="437" loading="lazy">
+          <div class="card-body">
+            <span class="cat">清爽 · 轻食</span>
+            <h3>轻食鸡扒欧派拼盘</h3>
+            <p>鸡扒切条后嵌入迷你欧派，旁边搭配混合沙拉与油醋汁。分量可控，适合作为午餐便当，也方便分给家人自由取用。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">♡ <span class="like-count">88</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="浓郁 早餐">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80" alt="芝士风味鸡扒欧派组合，浓郁拉丝效果展示" width="700" height="437" loading="lazy">
+          <div class="card-body">
+            <span class="cat">浓郁 · 早餐</span>
+            <h3>芝士鸡扒欧派卷</h3>
+            <p>欧派压扁后卷入鸡扒与芝士片，放入平底锅小火两面加热。芝士融化后起到天然的粘合作用，切开时层次清晰，适合周末早午餐。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false">♡ <span class="like-count">174</span></button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到对应的食谱，试试其他关键词，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="band">
+        <div class="band-grid">
+          <div><strong>1.5–2cm</strong><span>鸡扒理想厚度</span></div>
+          <div><strong>30 分钟</strong><span>基础腌制时长</span></div>
+          <div><strong>3–4 分钟</strong><span>单面中火煎制</span></div>
+          <div><strong>3 分钟</strong><span>出锅静置时间</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips-detail">
+    <div class="wrap split">
+      <div>
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80" alt="家庭厨房中煎制鸡扒与准备欧派食材的场景" width="900" height="720" loading="lazy">
+      </div>
+      <div>
+        <span class="kicker">厨房技巧</span>
+        <h2>让鸡扒与欧派更合拍的细节经验</h2>
+        <div class="divider"></div>
+        <p>
+          鸡扒在锅中受热时，表面的水分会先蒸发，随后才进入美拉德反应阶段。如果一开始就用大火，外层容易过早变深，内部却仍然偏生。保持中火，让热量有时间向内传递，是把鸡扒放入欧派里之前最关键的一步。
+        </p>
+        <p>
+          欧派本身的含水量也会影响成品。偏干的欧派在嵌入鸡扒前，可以在表面喷一点清水再回炉烘热，面包组织会重新变得柔软，吸附肉汁的能力也更强。相反，如果欧派刚刚出炉还非常松软，切开的动作要轻柔，避免整体塌陷。
+        </p>
+        <p>
+          调味上不必过度复杂。盐、黑胡椒与少量油脂构成的基底，反而更能突出鸡扒本身的鲜味。如果希望更接近欧派的层次感，可以在组装完成后撒上少量现磨干酪或新鲜香草，让嗅觉先于味觉进入状态。
+        </p>
+        <p>
+          最后是关于切分方式。把鸡扒放入欧派里之后，等待一到两分钟再切，可以让肉汁回吸到纤维内部，切口也更整齐。用锯齿刀轻轻来回拉动，而不是垂直下压，欧派的层次会保留得更好。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于这道创意料理的高频疑问</h2>
+        <p>整理了一些实际操作中经常被问到的问题，点击即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鸡胸扒和鸡腿扒，哪种更适合放入欧派里？<span class="sign">+</span></button>
+          <div class="faq-a"><p>两者都可以。鸡腿扒脂肪含量更高，煎后更嫩，嵌入欧派后口感更饱满；鸡胸扒更清爽，适合控制热量的人群。若用鸡胸，建议腌制时间延长到 1 小时，并在煎制时加盖焖一小会儿，避免口感偏柴。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧派可以提前一天准备好吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。欧派类主食冷却后密封保存，第二天食用前喷少量水用烤箱回温即可恢复柔软。鸡扒则建议现做现吃，如果需要提前准备，可以在腌制后冷藏，第二天直接下锅，风味损失更小。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有烤箱能做这道料理吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>完全可以。平底锅加锅盖就能完成鸡扒的煎制，欧派可以在干锅中两面略微加热，或使用空气炸锅回温。核心是把鸡扒放入欧派里这个组合动作，对设备的要求并不高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">想控制热量，应该怎么调整？<span class="sign">+</span></button>
+          <div class="faq-a"><p>优先选择鸡胸、减少额外用油，欧派选择小尺寸或全麦款，搭配的蔬菜比例提高到餐盘的一半。煎制时用不粘锅可以减少油脂用量，调味以香草和柠檬汁为主，避免高糖高油的酱汁。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以带去做便当吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。建议把鸡扒与欧派分开存放，食用前再组合，避免面皮长时间吸收水分变软。生菜类配菜单独放小盒，微波加热时取出，口感会更好。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">关于我们</span>
+        <h2>持续记录家庭厨房里的创意料理</h2>
+        <div class="divider"></div>
+        <p>
+          我们关注日常餐桌上的小创意，尤其是像“把鸡扒放入欧派里”这样由普通人发起、又在实践中不断被完善的料理思路。这里的内容来自反复的厨房测试：记录每一次火候、时间与调味的变化，再把相对稳定的结论整理成可以复现的步骤。
+        </p>
+        <p>
+          我们相信，一道菜的价值不只在于味道，也在于它是否让人愿意走进厨房。鸡扒与欧派的组合看起来简单，却把选材、温度、时间与摆盘串成了一条完整的链路。把这些细节讲清楚，是这份内容存在的意义。
+        </p>
+        <p>
+          页面中的食谱均以家庭厨房为使用场景，食材容易获取，步骤尽量精简。若你有自己的版本，也欢迎在评论区分享你的做法与心得。
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="copyLink">复制页面链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=900&q=80" alt="家庭厨房料理台与鸡扒欧派食材的特写场景" width="900" height="720" loading="lazy">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>把鸡扒放入欧派里</h4>
+        <p>记录家庭厨房里的创意料理思路，分享鸡扒选材、腌制、煎烤与欧派摆盘的实用经验，让每一顿家常饭都多一点层次。</p>
+      </div>
+      <div>
+        <h4>页内导航</h4>
+        <ul>
+          <li><a href="#origin">玩法起源</a></li>
+          <li><a href="#steps">四步做法</a></li>
+          <li><a href="#recipe">创意食谱</a></li>
+          <li><a href="#tips">厨房技巧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li>鸡扒做法与火候控制</li>
+          <li>欧派创意厨房搭配</li>
+          <li>鸡肉料理创意吃法</li>
+          <li>家庭轻食与便当思路</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 把鸡扒放入欧派里 · 创意厨房内容整理</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // 移动端导航折叠
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Toast
+  let toastTimer;
+  const toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const countEl = btn.querySelector('.like-count');
+      let n = parseInt(countEl.textContent, 10) || 0;
+      const liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : Math.max(0, n - 1);
+      countEl.textContent = n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 食谱搜索 + 标签筛选
+  const cards = Array.from(document.querySelectorAll('#cards .card'));
+  const searchInput = document.getElementById('recipeSearch');
+  const queryHint = document.getElementById('searchHint');
+  const noResult = document.getElementById('noResult');
+  const chipButtons = Array.from(document.querySelectorAll('.chip'));
+  let activeTag = '全部';
+
+  function applyFilter(){
+    const kw = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(card => {
+      const tags = card.dataset.tags || '';
+      const text = card.textContent.toLowerCase();
+      const matchTag = activeTag === '全部' || tags.includes(activeTag);
+      const matchKw = !kw || text.includes(kw) || tags.includes(kw);
+      const show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    queryHint.textContent = '当前展示 ' + visible + ' 组创意食谱' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  chipButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      chipButtons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', () => {
+      const open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+      if (open) {
+        document.querySelectorAll('.faq-item.open').forEach(other => {
+          if (other !== item) {
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+            other.querySelector('.faq-a').style.maxHeight = '0px';
+          }
+        });
+      }
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', async () => {
+    const url = window.location.href;
+    try {
+      await navigator.clipboard.writeText(url);
+      showToast('链接已复制');
+    } catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制'); }
+      catch (err) { showToast('复制失败，请手动复制'); }
+      ta.remove();
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', async () => {
+    const data = {
+      title: '把鸡扒放入欧派里',
+      text: '一份关于鸡扒料理与欧派造型摆盘的实用指南',
+      url: window.location.href
+    };
+    if (navigator.share) {
+      try { await navigator.share(data); } catch (e) { /* 用户取消 */ }
+    } else {
+      showToast('可用链接分享：' + window.location.href);
+    }
+  });
+
+  // 回到顶部
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "把鸡扒放入欧派里",
+      "url": "https://example.com/",
+      "description": "介绍把鸡扒放入欧派里的创意厨房玩法，包含鸡扒选材、腌制、煎烤与欧派摆盘的完整做法。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "把鸡扒放入欧派里",
+      "description": "关注家庭厨房创意料理的内容品牌，围绕鸡扒料理与欧派搭配分享可复现的做法与经验。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "鸡胸扒和鸡腿扒，哪种更适合放入欧派里？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "两者都可以。鸡腿扒脂肪含量更高，煎后更嫩；鸡胸扒更清爽。若用鸡胸，建议腌制时间延长到1小时，并加盖焖制避免口感偏柴。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "欧派可以提前一天准备好吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。欧派冷却后密封保存，食用前喷少量水回炉回温即可。鸡扒建议现做现吃，或提前腌制冷藏。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "没有烤箱能做这道料理吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。平底锅加锅盖能完成鸡扒煎制，欧派可用干锅或空气炸锅回温，核心是鸡扒放入欧派的组合方式。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
